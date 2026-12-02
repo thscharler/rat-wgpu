@@ -20,6 +20,7 @@ use crate::font::CellBox;
 use crate::util::intersect;
 use euclid::Vector2D;
 use raqote::Transform;
+use std::cmp::max;
 use std::collections::HashMap;
 use std::sync::Arc;
 
@@ -261,6 +262,23 @@ impl ImageBuffer {
             area.y as i32 * font_box.height as i32,
             area.width as u32 * font_box.width,
             area.height as u32 * font_box.height,
+        )
+    }
+
+    /// Convert a screen area to an enclosing ratatui Rect.
+    ///
+    /// This will not check if the area is inside the window bounds.
+    pub fn px_rect(&self, px_area: (i32, i32, u32, u32)) -> ratatui_core::layout::Rect {
+        let font_box = self.cell_box;
+
+        let x = max(px_area.0, 0) as u32;
+        let y = max(px_area.1, 0) as u32;
+
+        ratatui_core::layout::Rect::new(
+            (x / font_box.width) as u16,
+            (y / font_box.height) as u16,
+            px_area.2.div_ceil(font_box.width) as u16,
+            px_area.3.div_ceil(font_box.height) as u16,
         )
     }
 
