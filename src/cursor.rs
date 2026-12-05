@@ -1,6 +1,6 @@
-//! 
+//!
 //! Cursor styling and blink control.
-//! 
+//!
 
 use std::ops::{BitAnd, BitOr};
 
@@ -25,8 +25,8 @@ pub enum CursorStyle {
 }
 
 impl CursorStyle {
-    /// Switches to the matching LTR cursor. 
-    /// 
+    /// Switches to the matching LTR cursor.
+    ///
     /// When using a bar-cursor it needs to appear on the left or
     /// the right edge of the cell-box dependent on the writing direction.
     /// Other cursor types are not changed.
@@ -38,7 +38,7 @@ impl CursorStyle {
         }
     }
 
-    /// Switches to the matching RTL cursor. 
+    /// Switches to the matching RTL cursor.
     ///
     /// When using a bar-cursor it needs to appear on the left or
     /// the right edge of the cell-box dependent on the writing direction.

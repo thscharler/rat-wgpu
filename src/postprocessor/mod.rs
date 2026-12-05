@@ -2,12 +2,12 @@
 //! Postprocessing for the terminal screen.
 //!
 
+use crate::font::CellBox;
 use std::any::Any;
 use wgpu::{CommandEncoder, Device, Queue, SurfaceConfiguration, TextureView};
-use crate::font::CellBox;
 
-pub mod default;
 pub mod crt;
+pub mod default;
 
 pub trait PostProcessorBuilder {
     /// Called during initialization of the backend. This should fully

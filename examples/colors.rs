@@ -64,7 +64,7 @@ impl ApplicationHandler for App {
                     .with_backends("vulkan")
                     .with_width_and_height(size.width, size.height)
                     .build_with_target(self.window.as_ref().unwrap().clone())
-                    .unwrap()
+                    .unwrap(),
             )
             .unwrap(),
         );
