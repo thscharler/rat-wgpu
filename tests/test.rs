@@ -5,7 +5,6 @@ use image::load_from_memory;
 use image::{ExtendedColorType, GenericImageView};
 use rat_wgpu::WgpuBackendBuilder;
 use rat_wgpu::font::{Font, font_db};
-use rat_wgpu::postprocessor::default::DefaultPostProcessorBuilder;
 use ratatui_core::style::Color;
 use ratatui_core::style::Stylize;
 use ratatui_core::terminal::Terminal;
