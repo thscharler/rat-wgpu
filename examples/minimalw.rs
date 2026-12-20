@@ -290,8 +290,9 @@ fn render_tui(area: Rect, buf: &mut Buffer, state: &mut MinimalState) {
         .style(state.theme.style(Style::STATUS_BASE))
         .center_margin(1)
         .center(Line::from(state.status.as_str()))
-        .end(timer_span, Span::from(" "))
-        .end_bare(
+        .end(timer_span)
+        .end(Span::from(" "))
+        .end(
             Span::from(format!("event({:05})", format!("{:.0?}", state.last_event)))
                 .style(status_color_2),
         )
