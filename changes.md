@@ -1,3 +1,7 @@
+# 1.0.8
+
+* update dependencies
+
 # 1.0.7
 
 * feat: add ImageBuffer::px_rect() to convert from 2d to Rect

@@ -1,6 +1,6 @@
 [package]
 name = "rat-wgpu"
-version = "1.0.7"
+version = "1.0.8"
 authors = ["thscharler <thscharler@gmail.com>"]
 edition = "2024"
 description = "ratatui backend with wgpu rendering"
@@ -59,8 +59,8 @@ winit = { version = "0.30", optional = true }
 [dev-dependencies]
 image = { version = "0.25", default-features = false, features = ["png"] }
 ratatui-widgets = { version = "0.3", default-features = false }
-rat-widget = { version = "3.3", features = ["cli-clipboard"] }
-rat-theme4 = { version = "4.5" }
+rat-widget = { version = "4.0", features = ["cli-clipboard"] }
+rat-theme4 = { version = "5.0" }
 serial_test = "4.0"
 futures-lite = "2.6"
 anyhow = "1.0"
