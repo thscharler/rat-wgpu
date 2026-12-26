@@ -55,7 +55,7 @@ futures-lite = "2.6"
 image = { version = "0.25", default-features = false, features = ["png"] }
 palette = "0.7"
 rat-theme4 = { version = "5.0" }
-rat-widget = { version = "4.0", features = ["cli-clipboard"] }
+rat-widget = { version = "4.1", features = ["cli-clipboard"] }
 ratatui-widgets = { version = "0.3", default-features = false }
 serial_test = "4.0"
 
